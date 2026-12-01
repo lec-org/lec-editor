@@ -1,1 +1,19 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48"><rect width="48" height="48" rx="12" fill="#245ce0"/><path d="m17 14-8 10 8 10m14-20 8 10-8 10M27 12l-6 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" fill="none">
+  <style>
+    .bg-start { stop-color: #255D93; }
+    .bg-end { stop-color: #102D50; }
+    @media (prefers-color-scheme: dark) {
+      .bg-start { stop-color: #15273E; }
+      .bg-end { stop-color: #0B1626; }
+    }
+  </style>
+  <defs>
+    <linearGradient id="line-bg" x1="512" y1="0" x2="512" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" class="bg-start"/>
+      <stop offset="1" class="bg-end"/>
+    </linearGradient>
+  </defs>
+  <rect width="1024" height="1024" rx="228" fill="url(#line-bg)"/>
+  <g fill="#E8F5FF"><path d="M247 228 C358 267 488 336 594 415 C641 450 648 488 607 523 C507 610 365 689 195 752 C184 756 180 746 189 739 C296 656 410 570 496 483 C505 474 503 468 493 460 C407 391 313 330 237 266 C216 248 216 223 234 225 Z"/></g>
+  <g fill="#80C6F6"><path d="M620 647 H815 Q827 647 825 660 L817 701 Q814 717 798 717 H603 Q591 717 594 704 L602 663 Q605 647 620 647Z"/></g>
+</svg>
